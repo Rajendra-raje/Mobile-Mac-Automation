@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.automation.mobile.MobileCalcTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 36.14 s -- in com.automation.mobile.MobileCalcTest

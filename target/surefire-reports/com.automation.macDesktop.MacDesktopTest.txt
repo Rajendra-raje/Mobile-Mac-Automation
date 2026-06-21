@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.automation.macDesktop.MacDesktopTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.07 s -- in com.automation.macDesktop.MacDesktopTest

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-21T18:42:56 IST" name="Surefire suite" finished-at="2026-06-21T18:43:19 IST" duration-ms="22781">
+    <groups>
+    </groups>
+    <test started-at="2026-06-21T18:42:56 IST" name="Surefire test" finished-at="2026-06-21T18:43:19 IST" duration-ms="22781">
+      <class name="com.automation.macDesktop.MacDesktopTest">
+        <test-method is-config="true" signature="globalSetup()[pri:0, instance:com.automation.macDesktop.MacDesktopTest@1a0dcaa]" started-at="2026-06-21T18:42:56 IST" name="globalSetup" finished-at="2026-06-21T18:42:56 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- globalSetup -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.macDesktop.MacDesktopTest@1a0dcaa]" started-at="2026-06-21T18:42:56 IST" name="setUp" finished-at="2026-06-21T18:42:56 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCalculatorToTextEditPipeline()[pri:0, instance:com.automation.macDesktop.MacDesktopTest@1a0dcaa]" started-at="2026-06-21T18:42:56 IST" name="testCalculatorToTextEditPipeline" finished-at="2026-06-21T18:43:17 IST" duration-ms="21696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCalculatorToTextEditPipeline -->
+        <test-method is-config="true" signature="quitSession()[pri:0, instance:com.automation.macDesktop.MacDesktopTest@1a0dcaa]" started-at="2026-06-21T18:43:17 IST" name="quitSession" finished-at="2026-06-21T18:43:19 IST" duration-ms="1074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitSession -->
+        <test-method is-config="true" signature="globalTeardown()[pri:0, instance:com.automation.macDesktop.MacDesktopTest@1a0dcaa]" started-at="2026-06-21T18:43:19 IST" name="globalTeardown" finished-at="2026-06-21T18:43:19 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- globalTeardown -->
+      </class> <!-- com.automation.macDesktop.MacDesktopTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
